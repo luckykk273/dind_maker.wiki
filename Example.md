@@ -97,7 +97,7 @@ PROJECT_PREFIX ?= sonic
 **Start to build**  
 Now we can start a new daemon, create the image and run the container:
 ```bash
-~/dind_maker/Example$ cd ..
+~/dind_maker$ cd Example
 ~/dind_maker/Example$ make docker_daemon_start
 ~/dind_maker/Example$ make docker_daemon_check
 ~/dind_maker/Example$ make docker_build
